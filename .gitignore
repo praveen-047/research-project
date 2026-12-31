@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+data/cropped_plates/enterococcus
+data/cropped_plates/staphylococcus
+data/raw_images/enterococcus
+data/raw_images/staphylococcus
+
+data/yolo_plate_dataset/images/train
+data/yolo_plate_dataset/images/val
+
+data/yolo_plate_dataset/images/labels/train
+data/yolo_plate_dataset/images/labels/val
+
+data/yolo_plate_dataset/data.yaml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
