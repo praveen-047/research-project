@@ -1,0 +1,5 @@
+names:
+  0: agar_plate
+path: /Users/praveen/PycharmProjects/gramPositive/data/yolo_plate_dataset
+train: images/train
+val: images/val
