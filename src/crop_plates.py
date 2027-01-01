@@ -8,7 +8,11 @@ from ultralytics import YOLO
 model = YOLO("/Users/praveen/PycharmProjects/gramPositive/src/runs/segment/train-4/weights/best.pt")
 
 # 2. Use absolute path and match both .jpg and .jpeg across all class subfolders
+
+# paste the path to folder which has enterococcus and staphylococcus images
 raw_dir = "/Users/praveen/PycharmProjects/gramPositive/data/raw_images"
+
+# This is the path where cropped images will be stored by our model
 out_base = "/Users/praveen/PycharmProjects/gramPositive/data/cropped_plates"
 
 img_paths = glob.glob(f"{raw_dir}/*/*.jpg") + glob.glob(f"{raw_dir}/*/*.jpeg")

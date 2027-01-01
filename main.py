@@ -373,5 +373,4 @@ def main(path):
 
 if __name__ == "__main__":
     image_path = "/Users/praveen/PycharmProjects/gramPositive/data/yolo_plate_dataset/images/train/E-(10).jpeg"
-
     main(image_path)
