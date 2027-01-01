@@ -14,6 +14,7 @@ out_base = "/Users/praveen/PycharmProjects/gramPositive/data/cropped_plates"
 img_paths = glob.glob(f"{raw_dir}/*/*.jpg") + glob.glob(f"{raw_dir}/*/*.jpeg")
 print(f"Found {len(img_paths)} images")
 i = 0
+
 for img_path in img_paths:
     img = cv2.imread(img_path)
     if img is None:

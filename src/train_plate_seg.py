@@ -7,7 +7,7 @@ model = YOLO("yolo11n-seg.pt")
 # Train on your 30–40 labeled plate images
 model.train(
     data="/Users/praveen/PycharmProjects/gramPositive/data/yolo_plate_dataset/data.yaml",
-    epochs=50,
+    epochs=10,
     imgsz=640,
     batch=8
 )
